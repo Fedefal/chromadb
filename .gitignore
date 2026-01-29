@@ -1,0 +1,7 @@
+# Virtualenv
+app/vectorsearch/
+vectorsearch/
+
+# Cache Python
+__pycache__/
+*.pyc
